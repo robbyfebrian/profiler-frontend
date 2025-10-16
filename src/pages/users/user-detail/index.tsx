@@ -196,7 +196,7 @@ const UserDetailPage = () => {
               )}
               <div>
                 <span className='text-sm text-gray-600'>Email</span>
-                <p className='text-gray-800 font-medium'>{user.email}</p>
+                <p className='text-gray-800 font-medium line-clamp-1'>{user.email}</p>
               </div>
             </div>
           </div>
